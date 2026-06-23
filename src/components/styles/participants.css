@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+}
+.person {
+    background: linear-gradient(bisque, #d8c3a8);
+    border: 3px solid #fbd6aa;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+@keyframes up {
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(-10px);
+    }
+
+}
+.person:hover {
+    animation: up 0.2s ease-in-out forwards;
+    box-shadow: #d5cbc7 10px 10px 10px ;
+}
+h2{
+    font-size: 35px;
+    color:bisque;
+}
+h3{
+    font-size: 30px;
+    color: #cab194;
+    width:450px;
+    border-bottom: 2px dashed black;
+    padding-bottom: 25px;
+}
+
+
+.about{
+    color: #a89884;
+
+
+}
